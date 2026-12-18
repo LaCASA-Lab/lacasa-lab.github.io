@@ -13,9 +13,8 @@ hero_image: /lacasa-website/assets/kicad/kicad-pcb-banner.jpg
   .info-box { background: #0f7f99; color: #fff; border-radius: 8px; padding: 1rem;
               text-align: center; font-size: 1.15rem; }
   .info-box strong { color: #fff; }
-  .side { position: sticky; top: 1rem; }
   .side h4 { margin-top: 1.25rem; margin-bottom: .4rem; }
-  .side ul { margin-top: 0; }
+  .side ol, .side ul { margin-top: 0; }
 </style>
 
 <div class="wide">
@@ -28,7 +27,7 @@ hero_image: /lacasa-website/assets/kicad/kicad-pcb-banner.jpg
 
   <div class="columns">
 
-    <div class="column is-3">
+    <div class="column is-4">
       <div class="side">
         <p>Build a 555-timer LED flasher on a breadboard, then turn it into a real, manufactured
         two-layer PCB that you solder and test yourself.</p>
@@ -38,32 +37,43 @@ hero_image: /lacasa-website/assets/kicad/kicad-pcb-banner.jpg
 
         <p><a class="button is-primary is-fullwidth" href="{{ pdf }}" download>Download the PDF</a></p>
 
-        <h4>What you'll learn</h4>
-        <ul>
-          <li>How a two-layer PCB is built</li>
-          <li>How a 555 timer works in astable mode</li>
-          <li>Building and testing the circuit on a breadboard</li>
-          <li>Drawing a schematic in KiCad and running ERC</li>
-          <li>Choosing footprints that match real parts</li>
-          <li>Placing and routing a two-layer board</li>
-          <li>Running DRC and checking the 3D view</li>
-          <li>Generating Gerber and drill files</li>
-          <li>Ordering the PCB and soldering it</li>
-        </ul>
+        <h4>Learning objectives</h4>
+        <p>After completing this tutorial, you should be able to:</p>
+        <ol>
+          <li>Explain the basic construction and purpose of a two-layer PCB.</li>
+          <li>Explain the operation of a 555 timer in astable mode.</li>
+          <li>Calculate the approximate frequency, period, and duty cycle of a 555 oscillator.</li>
+          <li>Construct and test the circuit on a solderless breadboard.</li>
+          <li>Create and organize a KiCad project.</li>
+          <li>Draw a schematic and run the Electrical Rules Checker.</li>
+          <li>Distinguish between schematic symbols and PCB footprints.</li>
+          <li>Select footprints that match actual physical components.</li>
+          <li>Place and route a two-layer through-hole PCB.</li>
+          <li>Add a board outline, ground plane, and silkscreen labels.</li>
+          <li>Run the Design Rules Checker and inspect the board in the 3D Viewer.</li>
+          <li>Generate and inspect Gerber and drill files.</li>
+          <li>Order a prototype PCB.</li>
+          <li>Assemble and hand-solder through-hole components safely.</li>
+        </ol>
 
-        <h4>Before you start</h4>
+        <h4>Prerequisites</h4>
+        <p>This tutorial assumes that you:</p>
         <ul>
-          <li>Basic circuits: Ohm's law, resistors, capacitors</li>
-          <li>Some breadboard and multimeter experience</li>
-          <li>A Windows computer to install KiCad</li>
+          <li>Understand voltage, current, resistance, and capacitance.</li>
+          <li>Can apply Ohm's law.</li>
+          <li>Can identify resistor and capacitor values.</li>
+          <li>Have basic experience using a breadboard and digital multimeter.</li>
+          <li>Understand the distinction between V<sub>CC</sub> and ground.</li>
+          <li>Have access to a Windows computer on which software can be installed.</li>
         </ul>
+        <p>Prior experience with KiCad or PCB fabrication is not required.</p>
       </div>
     </div>
 
-    <div class="column is-9">
+    <div class="column is-8">
       <iframe src="{{ pdf }}#view=FitH&navpanes=0"
               title="KiCad PCB tutorial (PDF)"
-              style="width: 100%; height: 85vh; border: 1px solid #ddd; border-radius: 6px;"></iframe>
+              style="width: 100%; height: 80vh; border: 1px solid #ddd; border-radius: 6px;"></iframe>
       <p class="is-size-7 mt-2">If the PDF does not show (common on phones), use the download button.</p>
     </div>
 
