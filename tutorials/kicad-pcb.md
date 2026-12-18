@@ -3,11 +3,8 @@ layout: page
 title: Designing Your First PCB Using KiCad
 subtitle: From breadboard to a finished 555-timer LED flasher board
 permalink: /tutorials/kicad-pcb/
+hero_image: /lacasa-website/assets/kicad/kicad-pcb-banner.jpg
 ---
-
-<figure class="image mb-5" style="max-width: 700px; margin: 0 auto;">
-  <img src="{{ '/assets/kicad/kicad-pcb-final.jpg' | relative_url }}" alt="The finished, assembled 555-timer LED flasher PCB">
-</figure>
 
 <div class="columns mb-5">
   <div class="column">
@@ -28,7 +25,7 @@ generate the manufacturing files, order the board, and solder and test it.
 **Authors:** Dr. Aleksandar Milenković and Vojin Dzeletović · **Version:** 1.1
 
 <p class="mt-4 mb-5">
-    <a class="button is-primary" href="{{ '/assets/kicad/KiCAD_LaCASA_Tutorial_v1.1.pdf' | relative_url }}" download>Download the PDF</a>
+  <a class="button is-primary" href="{{ '/assets/kicad/KiCAD_LaCASA_Tutorial_v1.1.pdf' | relative_url }}" download>Download the PDF</a>
 </p>
 
 <iframe src="{{ '/assets/kicad/KiCAD_LaCASA_Tutorial_v1.1.pdf' | relative_url }}"
