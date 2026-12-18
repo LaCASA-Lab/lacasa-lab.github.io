@@ -2,3 +2,4 @@ title: LaCASA Laboratory
 description: UAH LaCASA lab projects and tutorials
 baseurl: "/lacasa-website"
 theme: bulma-clean-theme
+theme_color: '#0f7f99'
