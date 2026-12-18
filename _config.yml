@@ -1,6 +1,4 @@
-title: LaCASA Laboratory
-description: UAH LaCASA lab projects and tutorials
-baseurl: "/lacasa-website"
-remote_theme: chrisrhymes/bulma-clean-theme@v0.14.0
-plugins:
-  - jekyll-remote-theme
+source "https://rubygems.org"
+
+gem "jekyll", "~> 4.3"
+gem "bulma-clean-theme", "1.0.0"
