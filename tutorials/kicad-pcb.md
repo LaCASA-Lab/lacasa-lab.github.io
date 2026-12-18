@@ -28,10 +28,10 @@ generate the manufacturing files, order the board, and solder and test it.
 **Authors:** Dr. Aleksandar Milenković and Vojin Dzeletović · **Version:** 1.1
 
 <p class="mt-4 mb-5">
-  <a class="button is-primary" href="{{ '/assets/kicad/KiCad_LaCASA_Tutorial_v1.1.pdf' | relative_url }}" download>Download the PDF</a>
+    <a class="button is-primary" href="{{ '/assets/kicad/KiCAD_LaCASA_Tutorial_v1.1.pdf' | relative_url }}" download>Download the PDF</a>
 </p>
 
-<iframe src="{{ '/assets/kicad/KiCad_LaCASA_Tutorial_v1.1.pdf' | relative_url }}"
+<iframe src="{{ '/assets/kicad/KiCAD_LaCASA_Tutorial_v1.1.pdf' | relative_url }}"
         title="KiCad PCB tutorial (PDF)"
         style="width: 100%; height: 900px; border: 1px solid #ddd;"></iframe>
 
