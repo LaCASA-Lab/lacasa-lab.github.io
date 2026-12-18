@@ -1,5 +1,11 @@
 ---
 ---
-$primary: #0f7f99;
 // Import Main CSS file from theme
 @import "main";
+
+// LaCASA primary color (#0f7f99)
+:root {
+  --bulma-primary-h: 191deg;
+  --bulma-primary-s: 82%;
+  --bulma-primary-l: 33%;
+}
