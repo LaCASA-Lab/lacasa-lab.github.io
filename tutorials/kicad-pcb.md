@@ -69,11 +69,11 @@ hero_image: /lacasa-website/assets/kicad/kicad-pcb-banner.jpg
         <p>Prior experience with KiCad or PCB fabrication is not required.</p>
       </div>
     </div>
-
-    <div class="column is-8">
+    
+    <div class="column is-8" style="display: flex; flex-direction: column;">
       <iframe src="{{ pdf }}#view=FitH&navpanes=0"
               title="KiCad PCB tutorial (PDF)"
-              style="width: 100%; height: 80vh; border: 1px solid #ddd; border-radius: 6px;"></iframe>
+              style="width: 100%; flex: 1; min-height: 80vh; border: 1px solid #ddd; border-radius: 6px;"></iframe>
       <p class="is-size-7 mt-2">If the PDF does not show (common on phones), use the download button.</p>
     </div>
 
