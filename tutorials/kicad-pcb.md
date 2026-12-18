@@ -10,7 +10,7 @@ hero_image: /lacasa-website/assets/kicad/kicad-pcb-banner.jpg
 
 <style>
   .wide { position: relative; width: 96vw; left: 50%; margin-left: -48vw; }
-  .info-box { background: #0f7f99; color: #fff; border-radius: 8px; padding: 1rem;
+  .info-box { background: #178dab; color: #fff; border-radius: 8px; padding: 1rem;
               text-align: center; font-size: 1.15rem; }
   .info-box strong { color: #fff; }
   .side h4 { margin-top: 1.25rem; margin-bottom: .4rem; }
