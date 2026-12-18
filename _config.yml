@@ -1,4 +1,4 @@
-source "https://rubygems.org"
-
-gem "jekyll", "~> 4.3"
-gem "bulma-clean-theme", "1.0.0"
+title: LaCASA Laboratory
+description: UAH LaCASA lab projects and tutorials
+baseurl: "/lacasa-website"
+theme: bulma-clean-theme
