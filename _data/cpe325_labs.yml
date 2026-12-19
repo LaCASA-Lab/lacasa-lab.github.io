@@ -1,0 +1,36 @@
+- num: 0
+  title: Getting Started with Code Composer Studio and the MSP430F5529 LaunchPad
+  file: Lab00_Tutorial.pdf
+- num: 1
+  title: Introduction to TI Code Composer Studio
+  file: Lab01_Tutorial.pdf
+- num: 2
+  title: C Data Types and Their Representation in Memory
+  file: Lab02_Tutorial.pdf
+- num: 3
+  title: "Digital I/O: LEDs and Switches"
+  file: Lab03_Tutorial.pdf
+- num: 4
+  title: Introduction to MSP430 Assembly Language Programming
+  file: Lab04_Tutorial.pdf
+- num: 5
+  title: "Assembly Language: Subroutines, Passing Parameters, and Hardware Multiplier"
+  file: Lab05_Tutorial.pdf
+- num: 6
+  title: MSP430 Interrupts and Universal Clock Subsystem
+  file: Lab06_Tutorial.pdf
+- num: 7
+  title: "MSP430 Timers: Watchdog Timer, Timers A and B"
+  file: Lab07_Tutorial.pdf
+- num: 8
+  title: UART Serial Communications
+  file: Lab08_Tutorial.pdf
+- num: 9
+  title: Synchronous Serial Communications
+  file: Lab09_Tutorial.pdf
+- num: 10
+  title: Analog-to-Digital and Digital-to-Analog Converters
+  file: Lab10_Tutorial.pdf
+- num: 11
+  title: Software Reverse Engineering
+  file: Lab11_Tutorial.pdf
