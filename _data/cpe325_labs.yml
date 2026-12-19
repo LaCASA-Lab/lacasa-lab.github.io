@@ -1,5 +1,5 @@
 - num: 0
-  title: Getting Started with Code Composer Studio and the MSP430F5529 LaunchPad
+  title: Getting Started with the MSP430F5529 LaunchPad
   file: Lab00_Tutorial.pdf
 - num: 1
   title: Introduction to TI Code Composer Studio
@@ -14,7 +14,7 @@
   title: Introduction to MSP430 Assembly Language Programming
   file: Lab04_Tutorial.pdf
 - num: 5
-  title: "Assembly Language: Subroutines, Passing Parameters, and Hardware Multiplier"
+  title: "Assembly: Subroutines, Passing Parameters, and Hardware Multiplier"
   file: Lab05_Tutorial.pdf
 - num: 6
   title: MSP430 Interrupts and Universal Clock Subsystem
