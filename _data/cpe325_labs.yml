@@ -14,7 +14,7 @@
   title: Introduction to MSP430 Assembly Language Programming
   file: Lab04_Tutorial.pdf
 - num: 5
-  title: "Assembly: Subroutines, Passing Parameters, and Hardware Multiplier"
+  title: "Subroutines, Passing Parameters, and Hardware Multiplier"
   file: Lab05_Tutorial.pdf
 - num: 6
   title: MSP430 Interrupts and Universal Clock Subsystem
