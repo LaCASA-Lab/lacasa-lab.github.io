@@ -4,5 +4,10 @@
   link: /tutorials/
 - name: Teaching
   link: /teaching/
+  dropdown:
+    - name: "CPE 323: Embedded Computer Systems"
+      link: /teaching/cpe323/
+    - name: "CPE 325: Embedded Systems Laboratory"
+      link: /teaching/cpe325/
 - name: People
   link: /people/
