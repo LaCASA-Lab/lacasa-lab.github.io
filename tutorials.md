@@ -159,6 +159,21 @@ permalink: /tutorials/
   </div>
 
   <div class="column is-4">
+    <div class="card course-card">
+      <div class="card-image">
+        <img src="{{ '/assets/tutorials/static-analysis-card.jpg' | relative_url }}" alt="Hex dump of an executable header under a magnifying glass">
+      </div>
+      <div class="card-content">
+        <p class="course-name">Static Analysis of Windows Executables</p>
+        <p>Free tools for looking inside an .exe or .dll without running it: hashes, strings, packers, PE headers and DLLs.</p>
+        <div class="buttons">
+          <a class="button course-btn" href="{{ '/tutorials/static-analysis/' | relative_url }}">Open tutorial</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="column is-4">
     <div class="course-placeholder">More tutorials coming soon</div>
   </div>
 
