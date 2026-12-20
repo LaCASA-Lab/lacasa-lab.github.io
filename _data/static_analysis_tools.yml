@@ -1,0 +1,62 @@
+# Tools shown on /tutorials/static-analysis/
+# icon: 1–3 letters shown in the small badge
+# note: optional small grey text under the name
+
+- name: VirusTotal
+  icon: VT
+  desc: Upload a file and scan it with dozens of antivirus engines at once.
+  link: https://www.virustotal.com/
+  button: Website
+
+- name: Get-FileHash
+  icon: "#"
+  note: Built into Windows
+  desc: "Compute a file's MD5, SHA-1 or SHA-256 hash from PowerShell, e.g. Get-FileHash file.exe -Algorithm MD5."
+  link: https://learn.microsoft.com/powershell/module/microsoft.powershell.utility/get-filehash
+  button: Docs
+
+- name: Strings
+  icon: Ab
+  note: Sysinternals
+  desc: Scan a file for readable ASCII and Unicode text such as messages, URLs and function names.
+  link: https://learn.microsoft.com/sysinternals/downloads/strings
+  button: Download
+
+- name: UPX
+  icon: UPX
+  desc: Free, open-source packer for executables; also unpacks files packed with UPX (upx -d).
+  link: https://upx.github.io/
+  button: Website
+
+- name: Detect It Easy
+  icon: DiE
+  note: Replaces PEiD
+  desc: Identify the packer, compiler, linker and protector used to build an executable.
+  link: https://github.com/horsicq/Detect-It-Easy
+  button: GitHub
+
+- name: PEview
+  icon: PE
+  desc: Browse the structure of PE and COFF files, including headers, sections, imports and exports.
+  link: http://wjradburn.com/software/
+  button: Website
+
+- name: Resource Hacker
+  icon: RH
+  desc: View and extract the resources inside an executable, such as icons, dialogs, menus and version info.
+  link: http://www.angusj.com/resourcehacker/
+  button: Website
+
+- name: Dependencies
+  icon: Dep
+  note: Modern Dependency Walker
+  desc: Show every DLL a program depends on as a tree; works with current versions of Windows.
+  link: https://github.com/lucasg/Dependencies
+  button: GitHub
+
+- name: Dependency Walker
+  icon: DW
+  note: Legacy (Windows 8 and older)
+  desc: The original dependency tree tool; may show false errors on Windows 7 and newer.
+  link: http://www.dependencywalker.com/
+  button: Website
