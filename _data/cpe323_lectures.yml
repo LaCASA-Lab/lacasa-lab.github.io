@@ -1,0 +1,83 @@
+- num: 1
+  title: "Computer Systems: A Brief Review"
+  folder: Module_01_ComputerSystemsReview
+  files:
+    - { label: Text, file: Module_01_ComputerSystemsReview_Text.pdf }
+- num: 2
+  title: Data Types and Number Representations in Modern Computers
+  folder: Module_02_DataTypes
+  files:
+    - { label: Text, file: Module_02_DataTypesNumberRepresentations_Text.pdf }
+- num: 3
+  title: MSP430 Instruction Set Architecture (ISA)
+  folder: Module_03_MSP430_ISA
+  files:
+    - { label: Text, file: Module_03_MSP430_ISA_Text.pdf }
+    - { label: Slides, file: Module_03_MSP430_ISA_Slides.pdf }
+- num: 4
+  title: MSP430 Assembly Language Programming
+  folder: Module_04_MSP430_Assembly
+  files:
+    - { label: Text, file: Module_04_MSP430_Assembly_Text.pdf }
+    - { label: Slides, file: Module_04_MSP430_Assembly_Slides.pdf }
+- num: 5
+  title: C Programming Language and MSP430 Assembly
+  folder: Module_05_CtoAssembly
+  files:
+    - { label: Text, file: Module_05_CtoMSP430Assembly_Text.pdf }
+- num: 6
+  title: MSP430 Interrupts and Interrupt Processing
+  folder: Module_06_Interrupts
+  files:
+    - { label: Text, file: Module_06_Interrupts_Text.pdf }
+    - { label: Slides, file: Module_06_Interrupts_Slides.pdf }
+- num: 7
+  title: MSP430 Clocks
+  folder: Module_07_Clocks
+  files:
+    - { label: Slides, file: Module_07_Clocks_Slides.pdf }
+- num: 8
+  title: Digital I/O and System Architecture
+  folder: Module_08_DigitalIO
+  files:
+    - { label: Digital I/O slides, file: Module_08_DigitalIO_Slides.pdf }
+    - { label: System slides, file: Module_08_SystemArchitecture_Slides.pdf }
+- num: 9
+  title: "MSP430 Timers: Watchdog Timer, Timer A/B, UCS"
+  folder: Module_09_Timers
+  files:
+    - { label: Text, file: Module_09_Timers_Text.pdf }
+    - { label: Slides, file: Module_09_Timers_Slides.pdf }
+- num: 10
+  title: "Serial Communication: UART and SPI"
+  folder: Module_10_SerialCommunication
+  files:
+    - { label: UART text, file: Module_10_UART_Text.pdf }
+    - { label: SPI text, file: Module_10_SPI_Text.pdf }
+    - { label: Slides, file: Module_10_SerialCommunication_Slides.pdf }
+- num: 11
+  title: Analog-to-Digital and Digital-to-Analog Converters
+  folder: Module_11_ADC_DAC
+  files:
+    - { label: ADC text, file: Module_11_ADC12_Text.pdf }
+    - { label: DAC text, file: Module_11_DAC12_Text.pdf }
+    - { label: Slides, file: Module_11_ADC_DAC_Slides.pdf }
+- num: 12
+  title: DMA and I/O Software Interfacing
+  folder: Module_12_DMA_SoftwareInterfacing
+  files:
+    - { label: DMA text, file: Module_12_DMA_Text.pdf }
+    - { label: Interfacing demos, file: Module_12_SoftwareInterfacing_Demos.pdf }
+    - { label: Slides, file: Module_12_DMA_Slides.pdf }
+- num: 13
+  title: Software Reverse Engineering and Stack Smashing
+  folder: Module_13_SoftwareReverseEngineering
+  files:
+    - { label: Reverse engineering text, file: Module_13_SoftwareReverseEngineering_Text.pdf }
+    - { label: Stack smashing text, file: Module_13_StackSmashing_Text.pdf }
+    - { label: Slides, file: Module_13_SoftwareReverseEngineering_Slides.pdf }
+- num: 14
+  title: MSP430 LCD_A Controller
+  folder: Module_14_LCD
+  files:
+    - { label: Slides, file: Module_14_LCD_Slides.pdf }
