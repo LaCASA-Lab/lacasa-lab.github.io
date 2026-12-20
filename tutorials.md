@@ -55,6 +55,36 @@ permalink: /tutorials/
   </div>
 
   <div class="column is-4">
+    <div class="card course-card">
+      <div class="card-image">
+        <img src="{{ '/assets/tutorials/gem5-card.jpg' | relative_url }}" alt="Terminal running a gem5 simulation">
+      </div>
+      <div class="card-content">
+        <p class="course-name">Getting Started with gem5</p>
+        <p>Build the gem5 simulator, run your own programs in it, and read the traces and statistics it produces.</p>
+        <div class="buttons">
+          <a class="button course-btn" href="{{ '/tutorials/gem5/' | relative_url }}">Open tutorial</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="column is-4">
+    <div class="card course-card">
+      <div class="card-image">
+        <img src="{{ '/assets/tutorials/papi-card.jpg' | relative_url }}" alt="Terminal showing PAPI instruction and cycle counts">
+      </div>
+      <div class="card-content">
+        <p class="course-name">Getting Started with PAPI</p>
+        <p>Use hardware performance counters to measure instructions, cycles, CPI and cache misses in your programs.</p>
+        <div class="buttons">
+          <a class="button course-btn" href="{{ '/tutorials/papi/' | relative_url }}">Open tutorial</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="column is-4">
     <div class="course-placeholder">More tutorials coming soon</div>
   </div>
 
