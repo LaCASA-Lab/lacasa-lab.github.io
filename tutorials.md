@@ -30,8 +30,7 @@ permalink: /tutorials/
       </div>
       <div class="card-content">
         <p class="course-name">Designing Your First PCB Using KiCad</p>
-        <p>Build a 555-timer LED flasher on a breadboard, then design, order, and solder your own
-        two-layer PCB.</p>
+        <p>Build a 555-timer LED flasher on a breadboard, then design, order, and solder your own two-layer PCB.</p>
         <div class="buttons">
           <a class="button course-btn" href="{{ '/tutorials/kicad-pcb/' | relative_url }}">Open tutorial</a>
         </div>
@@ -94,6 +93,66 @@ permalink: /tutorials/
         <p>Build and run the PARSEC multithreaded benchmarks, with the command line for every workload and input size.</p>
         <div class="buttons">
           <a class="button course-btn" href="{{ '/tutorials/parsec/' | relative_url }}">Open tutorial</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="column is-4">
+    <div class="card course-card">
+      <div class="card-image">
+        <img src="{{ '/assets/tutorials/exectime-card.jpg' | relative_url }}" alt="Stopwatch next to the output of the time command">
+      </div>
+      <div class="card-content">
+        <p class="course-name">Measuring Program Execution Time</p>
+        <p>Compare date, time, clock() and gettimeofday() for timing programs and code sections on Linux.</p>
+        <div class="buttons">
+          <a class="button course-btn" href="{{ '/tutorials/exectime/' | relative_url }}">Open tutorial</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="column is-4">
+    <div class="card course-card">
+      <div class="card-image">
+        <img src="{{ '/assets/tutorials/perf-card.jpg' | relative_url }}" alt="Profile bars showing where a program spends its time">
+      </div>
+      <div class="card-content">
+        <p class="course-name">Profiling with Linux perf</p>
+        <p>Count hardware events with perf stat and find your program's hot spots with perf record and report.</p>
+        <div class="buttons">
+          <a class="button course-btn" href="{{ '/tutorials/perf/' | relative_url }}">Open tutorial</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="column is-4">
+    <div class="card course-card">
+      <div class="card-image">
+        <img src="{{ '/assets/tutorials/spec-card.jpg' | relative_url }}" alt="Gauge and benchmark score bars">
+      </div>
+      <div class="card-content">
+        <p class="course-name">SPEC CPU Benchmarks</p>
+        <p>Build and run the SPEC CPU2017 and CPU2006 suites, with the command line for every benchmark.</p>
+        <div class="buttons">
+          <a class="button course-btn" href="{{ '/tutorials/spec/' | relative_url }}">Open tutorial</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="column is-4">
+    <div class="card course-card">
+      <div class="card-image">
+        <img src="{{ '/assets/tutorials/xen-card.jpg' | relative_url }}" alt="Diagram of virtual machines on a hypervisor on an ARM board">
+      </div>
+      <div class="card-content">
+        <p class="course-name">Xen Hypervisor on the Odroid XU4</p>
+        <p>Build and boot the Xen hypervisor on an ARM board, then launch your own virtual machine.</p>
+        <div class="buttons">
+          <a class="button course-btn" href="{{ '/tutorials/xen/' | relative_url }}">Open tutorial</a>
         </div>
       </div>
     </div>
