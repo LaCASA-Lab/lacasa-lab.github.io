@@ -85,6 +85,21 @@ permalink: /tutorials/
   </div>
 
   <div class="column is-4">
+    <div class="card course-card">
+      <div class="card-image">
+        <img src="{{ '/assets/tutorials/parsec-card.jpg' | relative_url }}" alt="Terminal building and running PARSEC benchmarks">
+      </div>
+      <div class="card-content">
+        <p class="course-name">Getting Started with PARSEC 3.0</p>
+        <p>Build and run the PARSEC multithreaded benchmarks, with the command line for every workload and input size.</p>
+        <div class="buttons">
+          <a class="button course-btn" href="{{ '/tutorials/parsec/' | relative_url }}">Open tutorial</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="column is-4">
     <div class="course-placeholder">More tutorials coming soon</div>
   </div>
 
