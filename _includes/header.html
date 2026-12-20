@@ -1,0 +1,6 @@
+{{ site.title }}
+{% if site.data.navigation %} {% for item in site.data.navigation %} {% if item.dropdown %}
+{{- item.name -}}
+{% for subitem in item.dropdown %} {{- subitem.name -}} {% endfor %}
+{% else %} {{- item.name -}} {% endif %} {% endfor %} {% endif %}
+{% if site.gh_sponsor %} Sponsor {% endif %}
