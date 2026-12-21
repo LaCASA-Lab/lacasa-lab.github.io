@@ -1,0 +1,207 @@
+# Alumni list on /people/, shown in this order.
+# degree: degree and graduation term.  notes: anything else (first job, awards...).
+# works: theses, dissertations and other links.
+#   file: a PDF inside assets/alumni/   or   url: a full web link   (or neither, for title only)
+
+graduate:
+  - name: Mark Scheidker
+    degree: M.S., Spring 2026
+    notes: "First job: NASA, Marshall Space Flight Center, AL"
+    works:
+      - type: Thesis
+        title: "NANDWorks: A Low-cost Testbed for Interfacing ONFI-compatible NAND Flash Memory Devices"
+        file: MarkScheidker_thesis.pdf
+
+  - name: Ranjan Hebbar
+    degree: Ph.D., Summer 2021
+    notes: "First job: VMware, Palo Alto, CA"
+    works:
+      - type: Dissertation
+        title: "PMU-Events-Driven DVFS Techniques for Improving Energy-Efficiency in Modern Processors"
+        file: RanjanHebbar_dissertation.pdf
+
+  - name: Prawar Poudel
+    degree: Ph.D., Spring 2021
+    notes: "First job: IBM, Austin, TX"
+    works:
+      - type: Dissertation
+        title: "Exploiting Physical Properties of Flash Memories for Enhancing Security and Energy-Efficiency of Embedded Systems"
+        file: PrawarPoudel_dissertation.pdf
+
+  - name: Igor Semenov
+    degree: M.S., Summer 2020
+    notes: "First job: Cepton, San Jose, CA"
+    works:
+      - type: Thesis
+        title: "An Implementation of ChaCha20 Stream Cypher in All-Programmable SoCs"
+        file: IgorSemenov_thesis.pdf
+      - type: Code
+        title: "FpgaCha on GitHub"
+        url: https://github.com/Goshik92/FpgaCha
+
+  - name: Mounika Ponugoti
+    degree: Ph.D., Summer 2019
+    notes: "First job: Qualcomm, San Diego, CA"
+    works:
+      - type: Dissertation
+        title: "Hardware Data Value Tracing in Multicores"
+        file: MounikaPonugoti_dissertation.pdf
+
+  - name: Ranjan Hebbar Seethur Raviraj
+    degree: M.S., Spring 2018
+    notes: Continued with Ph.D. studies
+    works:
+      - type: Thesis
+        title: "SPEC CPU2017: Performance, Energy, and Event Characterization on Modern Processors"
+        file: RanjanHebbar_thesis.pdf
+
+  - name: Prawar Poudel
+    degree: M.S., Spring 2018
+    notes: Continued with Ph.D. studies
+    works:
+      - type: Thesis
+        title: "Using NOR Flash Memory in Microcontrollers for Generating True Random Numbers"
+
+  - name: Ryan A. Cowart
+    degree: M.S., Fall 2017
+    notes: "First job: Navigation Technology Associates, Huntsville, AL"
+    works:
+      - type: Thesis
+        title: "An Implementation and Experimental Evaluation of Hardware Accelerated Ciphers in All-Programmable SoCs on Embedded and Workstation Computer Platforms"
+        file: RyanCowart_thesis.pdf
+
+  - name: Mounika Ponugoti
+    degree: M.S., Fall 2016
+    notes: Continued with Ph.D. studies
+    works:
+      - type: Thesis
+        title: "Techniques for Capturing and Filtering Data Value Traces in Multicores"
+        file: MounikaPonugoti_thesis.pdf
+
+  - name: Armen Dzhagaryan
+    degree: Ph.D., Fall 2016
+    notes: "First job: Dynetics, Huntsville, AL"
+    works:
+      - type: Dissertation
+        title: "A Framework for Optimizing Data Transfers Between Edge Devices and the Cloud Using Compression Utilities"
+        file: ArmenDzhagaryan_dissertation.pdf
+
+  - name: Amrish K. Tewar
+    degree: M.S., Spring 2015
+    notes: "First job: MathWorks, Natick, MA"
+    works:
+      - type: Thesis
+        title: "Experimental Evaluation of Techniques for Capturing and Compressing Hardware Traces in Multicores"
+        file: AmrishTewar_thesis.pdf
+
+  - name: Albert Myers
+    degree: M.S., Spring 2014
+    notes: "First job: AMRDEC, Huntsville, AL"
+    works:
+      - type: Thesis
+        title: "A Binary Instrumentation Tool Suite for Capturing and Compressing Traces for Multithreaded Software"
+        file: AlbertMyers_thesis.pdf
+
+  - name: Mladen Milosevic
+    degree: Ph.D., Summer 2013
+    notes: "Primary advisor: Dr. Jovanov. First job: Philips Research North America, Briarcliff, NY"
+    works:
+      - type: Dissertation
+        title: "Energy-efficient Distributed Wearable Physiological Monitoring: Framework and Implementations"
+
+  - name: Armen Dzhagaryan
+    degree: M.S., Spring 2013
+    notes: "First job: Gleason Research Associates, Huntsville, AL"
+    works:
+      - type: Thesis
+        title: "Performance and Energy Efficiency of Common Compression/Decompression Utilities: An Experimental Study in Mobile and Workstation Computer Platforms"
+        file: ArmenDzhagaryan_thesis.pdf
+
+  - name: John Stenmark
+    degree: M.S., Spring 2010
+    notes: "First job: Dynetics, Huntsville, AL"
+    works:
+      - type: Thesis
+        title: "Program Execution Trace Compression Analysis Tool"
+
+  - name: Vladimir Uzelac
+    degree: Ph.D., Spring 2010; M.S., Spring 2008
+    notes: "First job: Tensilica, San Jose, CA"
+    works:
+      - type: Dissertation
+        title: "Algorithms and Hardware Structures for Real-Time Compression of Program Traces"
+        file: VladimirUzelac_dissertation.pdf
+      - type: Thesis
+        title: "Microbenchmarks and Mechanisms for Reverse Engineering of Modern Branch Predictor Units"
+        file: VladimirUzelac_thesis.pdf
+
+  - name: Austin Rogers
+    degree: Ph.D., Spring 2010; M.S., Fall 2007; B.Sc., Spring 2005
+    notes: "First job: Dynetics, Huntsville, AL"
+    works:
+      - type: Dissertation
+        title: "Designing Cost-Effective Secure Processors for Embedded Systems: Principles, Challenges, and Architectural Solutions"
+        file: AustinRogers_dissertation.pdf
+      - type: Thesis
+        title: "Low Overhead Hardware Techniques for Software and Data Integrity and Confidentiality in Embedded Systems"
+        file: AustinRogers_thesis.pdf
+
+  - name: Richard Tuggle
+    degree: M.S., Fall 2007
+    notes: "First job: People Tec, Huntsville, AL"
+    works:
+      - type: Thesis
+        title: "Multiple Path Management Protocol for the Real-time Distributed Control of Sensors and Effectors"
+
+  - name: Chris Otto
+    degree: M.S., Fall 2006
+    notes: "Primary advisor: Dr. Jovanov. Won 2nd award at Alabama Launchpad 2007. First job: Cofounder, President and CEO of Halo Monitoring, Huntsville, AL"
+    works:
+      - type: Thesis
+        title: "An Implementation of a Wireless Body Area Network for Ambulatory Health Monitoring"
+        file: ChrisOtto_thesis.pdf
+
+  - name: Milena Milenković
+    degree: Ph.D., Spring 2005
+    notes: "First job: IBM, Austin, TX"
+    works:
+      - type: Dissertation
+        title: "Architectures for Run-time Verification of Code Integrity"
+        file: MilenaMilenkovic_dissertation.pdf
+
+undergraduate:
+  - name: Svetlana Freeman
+    degree: Spring 2023
+  - name: Kevin King
+    degree: Spring 2023
+  - name: Ethan O'Quin
+    degree: Spring 2021 – Spring 2022
+  - name: Jacob Walsh
+    degree: B.Sc., 2015
+  - name: Ryan Lindquist
+    degree: B.Sc., 2016
+    notes: Summer undergraduate researcher; Auburn University student
+  - name: Sunny Patel
+    degree: B.Sc., 2014
+    notes: "2014 Outstanding Undergraduate Student of ECE and CoE. First job: Intergraph, Huntsville, AL"
+  - name: Wil Gilmore
+    degree: B.Sc., 2013
+    notes: "First job: Lockheed Martin, Huntsville, AL"
+  - name: Armen Dzhagaryan
+    degree: B.Sc., 2011
+    notes: "First job: Adtran, Huntsville, AL"
+  - name: Fasil Mulat
+    degree: B.Sc., 2011
+    notes: "First job: graduate student at Auburn University"
+  - name: Nason Tackett
+    degree: B.Sc., 2011
+    notes: "Won the Best Senior Design award. First job: Quantum Technologies Inc, Huntsville, AL"
+  - name: Jim Marks
+    degree: B.Sc., 2007
+    notes: "SURF 2006 summer undergraduate research award. First job: Raytheon, Huntsville, AL"
+  - name: Elise Haley
+    degree: B.Sc., 2007
+    notes: "SURF 2006 summer undergraduate research award. First job: Boeing, Huntsville, AL"
+  - name: David Wachira
+    degree: B.Sc., 2006
+    notes: "SURF 2005 summer undergraduate research award. First job: Adtran, Huntsville, AL"
