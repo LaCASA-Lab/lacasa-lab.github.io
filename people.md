@@ -19,7 +19,11 @@ permalink: /people/
   .person-name { font-size: 1.4rem; font-weight: 600; color: #222; margin-bottom: .1rem; }
   .person-title { color: #178dab; font-weight: 500; margin-bottom: .6rem; }
   .person-degrees { margin: 0 0 .7rem 1.2rem; font-size: .95rem; }
-  .person-bio { color: #444; line-height: 1.6; margin: 0; }
+  .person-bio { color: #444; line-height: 1.6; }
+  .person-bio p { margin-bottom: .8rem; }
+  .person-bio a { color: #178dab; }
+  .person-contact { margin-top: .6rem; padding: .8rem 1rem; background: #f3fafc; border-left: 4px solid #178dab;
+                    border-radius: 0; font-size: .92rem; line-height: 1.6; color: #444; }
   @media (max-width: 700px) {
     .person { flex-direction: column; align-items: center; text-align: center; }
     .person-degrees { list-style: none; margin-left: 0; }
@@ -46,7 +50,14 @@ permalink: /people/
         {% for d in p.degrees %}<li>{{ d }}</li>{% endfor %}
       </ul>
       {% endif %}
-      {% if p.bio %}<p class="person-bio">{{ p.bio }}</p>{% endif %}
+      {% if p.bio %}<div class="person-bio">{{ p.bio | markdownify }}</div>{% endif %}
+      {% if p.contact or p.email %}
+      <div class="person-contact">
+        <strong>Contact</strong><br>
+        {% for c in p.contact %}{{ c }}<br>{% endfor %}
+        {% if p.email %}Email: <a href="mailto:{{ p.email }}">{{ p.email }}</a>{% endif %}
+      </div>
+      {% endif %}
     </div>
   </div>
 {% endfor %}
