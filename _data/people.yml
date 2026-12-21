@@ -2,42 +2,38 @@
 # Groups appear in this order, and people in each group appear in this order.
 # photo: file name inside assets/people/ (exact spelling and capitals).
 #        If the file isn't uploaded yet, the page shows initials instead.
+# Degrees: "Degree, Field, University, Country, Year" (leave out what you don't know).
 # bio: Markdown. Leave an empty line between paragraphs. Links: [text](https://...)
-# degrees, contact and email are optional.
+# contact and email are optional.
 
-- group: Director
+- group: Faculty Advisor
   people:
     - name: Dr. Aleksandar Milenković
       initials: AM
-      title: Department Chair and Professor of Electrical and Computer Engineering
+      title: Department Chair and Professor, Department of Electrical and Computer Engineering
       photo: AleksandarMilenkovic.jpg
       degrees:
         - Ph.D., University of Belgrade, Serbia, 1999
         - M.S., University of Belgrade, Serbia, 1997
         - Dipl. Ing., University of Belgrade, Serbia, 1994
       bio: |
-        I am Department Chair and Professor of [Electrical and Computer Engineering](https://uah.edu/eng/departments/ece) at [the University of Alabama in Huntsville](https://www.uah.edu/). I received my Ph.D., M.S., and Dipl. Ing. degrees from the University of Belgrade, Serbia in 1999, 1997, and 1994, respectively. I joined UAH in 2001. Before that, I held academic positions at [the Dublin City University](https://dcu.ie/) in Dublin, Ireland (2000-2001) and at [the School of Electrical Engineering](https://www.etf.bg.ac.rs/), The University of Belgrade (1994-2000).
+        Dr. Milenković is Department Chair and Professor of [Electrical and Computer Engineering](https://uah.edu/eng/departments/ece) at [the University of Alabama in Huntsville](https://www.uah.edu/), where he leads the LaCASA Laboratory and co-leads [the mHealth Laboratory](http://portal.mhealth.uah.edu/). He joined UAH in 2001, after academic positions at Dublin City University, Ireland (2000–2001) and the University of Belgrade, Serbia (1994–2000).
 
-        My research interests span the areas of computer architecture, energy-efficient computing, embedded systems, wireless sensor networks, and hardware design. In particular, my research focuses on non-volatile memories, hardware-oriented security, architectures for ensuring code and data integrity and confidentiality (a.k.a., secure processors), architectures for increased programmers’ productivity and debuggability, and memory hierarchy optimizations. I am also interested in developing new applications and systems for ubiquitous personal health monitoring (a.k.a., mHealth systems). I lead [the LaCASA Laboratory](http://lacasa.uah.edu/) and co-lead [the mHealth Laboratory](http://portal.mhealth.uah.edu/). With my students and collaborators I have published over 140 peer-reviewed journal and conference articles and hold five U.S. patents. My papers have been cited over 7,000 times (as of June 2023).
+        His research covers computer architecture, energy-efficient computing, embedded systems, and hardware design, with a focus on hardware-oriented security, secure processors, non-volatile memories, debuggability, and memory hierarchy optimizations. With his students and collaborators, he has published over 140 peer-reviewed journal and conference articles and holds five U.S. patents.
       contact:
-        - Department of Electrical and Computer Engineering
-        - The University of Alabama in Huntsville
-        - 301 Sparkman drive Huntsville, AL 35899
-        - U.S.A.
         - "Office: ENG 217-L or ENG 266"
         - "Phone: (256) 824 6830"
-        - "FAX: (256) 824 6803"
       email: milenka@uah.edu
 
 - group: Lab Members
   people:
     - name: Mr. Sayan Samanta
       initials: SS
-      title: Ph.D. Candidate, Electrical Engineering
+      title: Ph.D. Candidate, Department of Electrical and Computer Engineering
       photo: SayanSamanta.jpg
       degrees:
-        - Master's degree, Microelectronics, BITS Pilani
-        - Bachelor's degree, Electronics and Communication Engineering, Maulana Abul Kalam Azad University of Technology, West Bengal
+        - Master's, Microelectronics, BITS Pilani, India
+        - Bachelor's, Electronics and Communication Engineering, Maulana Abul Kalam Azad University of Technology, India
       bio: |
         Mr. Samanta is a Ph.D. candidate in Electrical Engineering. He was awarded the Ventre Fellowship to conduct research during the 2026–2027 academic year. Before starting his Ph.D., he worked for 12 years in the VLSI industry as a layout design engineer.
 
@@ -48,20 +44,20 @@
       title: Lecturer, Department of Electrical and Computer Engineering
       photo: JacksonLawrence.jpg
       degrees:
-        - M.E., Computer Engineering, University of Alabama in Huntsville, 2024
-        - B.E., Chemical Engineering, Auburn University, 2018
+        - M.E., Computer Engineering, University of Alabama in Huntsville, USA, 2024
+        - B.E., Chemical Engineering, Auburn University, USA, 2018
       bio: |
-        Mr. Lawrence is a lecturer in the Department of Electrical and Computer Engineering, where he teaches CPE 221 Computer Organization, CPE 323 Embedded Systems, CPE 431/531 Computer Architecture, and CPE 434/534 Operating Systems. He is also pursuing his Ph.D. in Computer Engineering.
+        Mr. Lawrence is a lecturer in Electrical and Computer Engineering and a Ph.D. student in Computer Engineering. He teaches CPE 221 Computer Organization, CPE 323 Embedded Systems, CPE 431/531 Computer Architecture, and CPE 434/534 Operating Systems.
 
-        Before joining the university, he worked as a control systems engineer for an industrial automation systems integrator. During that time, he worked on projects for customers in various manufacturing industries including ceramic matrix composites, oil refining, and reverse osmosis membrane production.
+        Before joining the university, he worked as a control systems engineer for an industrial automation systems integrator, on projects for customers in industries including ceramic matrix composites, oil refining, and reverse osmosis membrane production.
 
-    - name: Vojin Dzeletović
+    - name: Mr. Vojin Dzeletović
       initials: VD
       title: Ph.D. Student, Department of Electrical and Computer Engineering
       photo: VojinDzeletovic.jpeg
       degrees:
-        - Bachelor with Honours in Electrical and Computer Engineering, Faculty of Technical Sciences, University of Novi Sad, Serbia
+        - Bachelor with Honours, Electrical and Computer Engineering, University of Novi Sad, Serbia
       bio: |
-        Vojin Dzeletović is a Ph.D. student in the Department of Electrical and Computer Engineering.
+        Mr. Dzeletović is a Ph.D. student in Electrical and Computer Engineering. He received his bachelor's degree from the Faculty of Technical Sciences at the University of Novi Sad, Serbia.
 
-        From Fall 2024 to Fall 2026, he was a teaching assistant for CPE 203 Digital Logic Design Laboratory, CPE 211 Introduction to Computer Programming in Engineering, CPE 325 Embedded Systems Laboratory, CPE 427/527 VLSI Laboratory, and CPE 435/535 Operating Systems Laboratory.
+        From Fall 2024 to Fall 2026, he was a teaching assistant for the CPE 203 Digital Logic Design, CPE 211 Introduction to Computer Programming in Engineering, CPE 325 Embedded Systems, CPE 427/527 VLSI, and CPE 435/535 Operating Systems laboratories.
