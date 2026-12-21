@@ -1,0 +1,47 @@
+# People page: /people/
+# Groups appear in this order, and people in each group appear in this order.
+# photo: file name inside assets/people/ (exact spelling and capitals).
+#        If the file isn't uploaded yet, the page shows initials instead.
+# degrees and bio are optional.
+
+- group: Director
+  people:
+    - name: Dr. Aleksandar Milenković
+      initials: AM
+      title: Professor, Department of Electrical and Computer Engineering
+      photo: AleksandarMilenkovic.jpg
+      degrees:
+        - Degree, field, university, year
+      bio: >-
+        Bio coming soon.
+
+- group: Lab Members
+  people:
+    - name: Sayan Samanta
+      initials: SS
+      title: Title coming soon
+      photo: SayamSamanta.jpg
+      bio: >-
+        Bio coming soon.
+
+    - name: Jackson Lawrence
+      initials: JL
+      title: Lecturer, Department of Electrical and Computer Engineering
+      photo: JacksonLawrence.jpg
+      degrees:
+        - M.E., Computer Engineering, University of Alabama in Huntsville, 2024
+        - B.E., Chemical Engineering, Auburn University, 2018
+      bio: >-
+        Mr. Lawrence is a lecturer in the Department of Electrical and Computer
+        Engineering. Before joining the university, he worked as a control systems
+        engineer for an industrial automation systems integrator. During that time,
+        he worked on projects for customers in various manufacturing industries
+        including ceramic matrix composites, oil refining, and reverse osmosis
+        membrane production.
+
+    - name: Vojin Dzeletović
+      initials: VD
+      title: Title coming soon
+      photo: VojinDzeletovic.jpeg
+      bio: >-
+        Bio coming soon.
