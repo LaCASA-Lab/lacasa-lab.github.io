@@ -5,7 +5,7 @@ subtitle: "Build and run the PARSEC multithreaded<br>benchmark suite on the lab 
 permalink: /tutorials/parsec/
 ---
 
-{% assign pdf = '/assets/parsec/Running_Parsec-3.0.pdf' | relative_url %}
+{% assign pdf = '/assets/parsec/Parsec-3.0.pdf' | relative_url %}
 
 <style>
   .wide { position: relative; width: 96vw; left: 50%; margin-left: -48vw; }
