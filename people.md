@@ -28,6 +28,18 @@ permalink: /people/
     .person { flex-direction: column; align-items: center; text-align: center; }
     .person-degrees { list-style: none; margin-left: 0; }
   }
+  .alumni-sub { font-size: 1.15rem; font-weight: 600; color: #333; margin: 1.5rem 0 .6rem; }
+  .alumni-list { list-style: none; margin: 0 !important; padding: 0; }
+  .alumni-list > li { padding: .75rem 0; border-bottom: 1px solid #eee; margin: 0 !important; }
+  .alumni-name { font-weight: 600; color: #222; }
+  .alumni-meta { color: #555; }
+  .alumni-works { margin: .35rem 0 0 1.2rem !important; font-size: .95rem; }
+  .alumni-works li { margin: .15rem 0 !important; }
+  .alumni-works a { color: #178dab; }
+  .alumni-type { color: #777; }
+  .ug-list { columns: 2; column-gap: 2.5rem; }
+  .ug-list > li { break-inside: avoid; }
+  @media (max-width: 700px) { .ug-list { columns: 1; } }
 </style>
 
 {% for g in site.data.people %}
@@ -62,3 +74,36 @@ permalink: /people/
   </div>
 {% endfor %}
 {% endfor %}
+
+<h2 class="people-group">Alumni</h2>
+
+<p class="alumni-sub">Graduated Ph.D. and Master's Students</p>
+<ul class="alumni-list">
+{% for a in site.data.alumni.graduate %}
+  <li>
+    <span class="alumni-name">{{ a.name }}</span>
+    <span class="alumni-meta"> · {{ a.degree }}{% if a.notes %} · {{ a.notes }}{% endif %}</span>
+    {% if a.works %}
+    <ul class="alumni-works">
+      {% for w in a.works %}
+      <li><span class="alumni-type">{{ w.type }}:</span>
+        {% if w.file %}<a href="{{ '/assets/alumni/' | append: w.file | relative_url }}" target="_blank" rel="noopener">{{ w.title }}</a> (PDF)
+        {% elsif w.url %}<a href="{{ w.url }}" target="_blank" rel="noopener">{{ w.title }}</a>
+        {% else %}{{ w.title }}{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </li>
+{% endfor %}
+</ul>
+
+<p class="alumni-sub">Graduated Undergraduate Researchers</p>
+<ul class="alumni-list ug-list">
+{% for a in site.data.alumni.undergraduate %}
+  <li>
+    <span class="alumni-name">{{ a.name }}</span>
+    <span class="alumni-meta"> · {{ a.degree }}{% if a.notes %} · {{ a.notes }}{% endif %}</span>
+  </li>
+{% endfor %}
+</ul>
