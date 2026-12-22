@@ -31,6 +31,9 @@
       initials: SS
       title: Ph.D. Candidate, Department of Electrical and Computer Engineering
       photo: SayanSamanta.jpg
+      contact:
+        - "Office: ENG 245"
+      email: ss0443@uah.edu
       degrees:
         - Master's, Microelectronics, BITS Pilani, India
         - Bachelor's, Electronics and Communication Engineering, Maulana Abul Kalam Azad University of Technology, India
@@ -43,6 +46,9 @@
       initials: JL
       title: Lecturer, Department of Electrical and Computer Engineering
       photo: JacksonLawrence.jpg
+      contact:
+        - "Office: ENG 217-E"
+      email: jl0210@uah.edu
       degrees:
         - M.E., Computer Engineering, University of Alabama in Huntsville, USA, 2024
         - B.E., Chemical Engineering, Auburn University, USA, 2018
@@ -55,6 +61,9 @@
       initials: VD
       title: Ph.D. Student, Department of Electrical and Computer Engineering
       photo: VojinDzeletovic.jpeg
+      contact:
+        - "Office: ENG 245 or ENG 234"
+      email: vd0034@uah.edu
       degrees:
         - Bachelor with Honours, Electrical and Computer Engineering, University of Novi Sad, Serbia
       bio: |
