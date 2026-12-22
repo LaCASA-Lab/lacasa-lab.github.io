@@ -16,6 +16,18 @@
   topics: [Timers and PWM, Interrupts, Button debouncing, Serial communication (UART), Low-power modes, Servo motors, Breadboarding]
   credit: 'Arm based on an open 3D model from <a href="https://www.printables.com/model/449747-brazo-robotico-robotic-arm" target="_blank" rel="noopener">Printables</a>.'
 
+- title: Tetris on the MSP430
+  student: John Hyatt
+  semester: Fall 2026
+  video: JohnHyatt_project.mp4
+  poster: JohnHyatt_poster.jpg
+  description: >-
+    A playable Tetris game written from scratch for the MSP430, shown on a small
+    color LCD screen and played with four buttons on the breadboard. The board runs
+    the game and draws every frame itself, while the DMA controller streams each
+    finished frame to the screen over SPI so the processor can keep playing.
+  topics: [Timers, Interrupts, SPI communication, DMA, Memory management, Digital inputs (buttons), Breadboarding]
+
 - title: RGB Color Ball
   student: Belle Cowan
   semester: Spring 2026
