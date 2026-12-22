@@ -3,7 +3,7 @@ layout: page
 title: Designing Your First PCB Using KiCad
 subtitle: From breadboard blinks to a board of your own
 permalink: /tutorials/kicad-pcb/
-hero_image: /lacasa-website/assets/kicad/kicad-pcb-banner.jpg
+hero_image: /assets/kicad/kicad-pcb-banner.jpg
 ---
 
 {% assign pdf = '/assets/kicad/KiCAD_LaCASA_Tutorial_v1.1.pdf' | relative_url %}
