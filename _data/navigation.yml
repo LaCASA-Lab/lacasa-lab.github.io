@@ -9,5 +9,7 @@
       link: /teaching/cpe323/
     - name: "CPE 325: Embedded Systems Laboratory"
       link: /teaching/cpe325/
+    - name: "CPE 325: Student Projects"
+      link: /teaching/cpe325-projects/
 - name: People
   link: /people/
