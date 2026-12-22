@@ -1,0 +1,28 @@
+# Student projects on /teaching/cpe325-projects/ (newest first).
+# Files go in assets/projects/cpe325/
+# video: MP4 file   poster: picture shown before play
+# topics: what the student used from CPE 325
+
+- title: Two-Button Robotic Arm
+  student: Adam Wixtrom
+  semester: Fall 2026
+  video: AdamWixtrom_project.mp4
+  poster: AdamWixtrom_poster.jpg
+  description: >-
+    A small 3D-printed robotic arm with four servo motors (three joints and a claw)
+    that can pick up objects, controlled using only the two buttons on the MSP430
+    board. LEDs show which joint is selected, and the board reports its status to a
+    computer over a serial connection.
+  topics: [Timers and PWM, Interrupts, Button debouncing, Serial communication (UART), Low-power modes, Servo motors, Breadboarding]
+  credit: 'Arm based on an open 3D model from <a href="https://www.printables.com/model/449747-brazo-robotico-robotic-arm" target="_blank" rel="noopener">Printables</a>.'
+
+- title: RGB Color Ball
+  student: Belle Cowan
+  semester: Spring 2026
+  video: BelleCowan_project.mp4
+  poster: BelleCowan_poster.jpg
+  description: >-
+    A painted ball with an accelerometer inside that teaches the RGB color model.
+    Turning the ball changes an RGB LED to the color facing up, while three separate
+    red, green and blue LEDs show how much of each color is mixed in.
+  topics: [Analog-to-digital conversion (ADC), Timers and PWM, Interrupts, Low-power modes, Analog sensors, LEDs, Breadboarding]
