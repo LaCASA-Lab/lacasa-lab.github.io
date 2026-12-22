@@ -31,7 +31,7 @@ permalink: /teaching/cpe325-projects/
 finish the course with a project of their own design, combining the MSP430 peripherals they learned in the labs
 with external hardware. Here are some of them.</p>
 
-{% assign folder = '/assets/projects/cpe325/' %}
+{% assign folder = '/assets/cpe325-projects/' %}
 {% for p in site.data.cpe325_projects %}
   <div class="proj">
     <div class="proj-video">
