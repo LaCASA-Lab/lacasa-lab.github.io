@@ -1,0 +1,18 @@
+# Research projects on /projects/ (newest first).
+# image: card picture in assets/projects/ (9:5 shape works best)
+# links: buttons under the card (label + url)
+
+- title: Custom 16-bit RISC Processor
+  people: Sayan Samanta
+  when: Fall 2024
+  courses: CPE 531 Computer Architecture · CPE 527 VLSI Design
+  image: custom-isa-card.jpg
+  image_alt: Place-and-route layout of the processor chip, with the RAM block highlighted
+  description: >-
+    A custom instruction set designed from scratch and built as a real chip layout:
+    a two-cycle 16-bit processor with 16 instructions and 32 registers, written in
+    SystemVerilog, tested with assembly programs, then synthesized and placed and
+    routed in a 90 nm standard-cell library.
+  links:
+    - label: View on GitHub
+      url: https://github.com/ss0443-uah/Custom-ISA-Design-and-Implementation
