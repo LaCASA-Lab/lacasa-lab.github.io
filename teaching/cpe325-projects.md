@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "CPE 325: Student Projects"
-subtitle: "Final projects built by students<br>on the MSP430F5529 LaunchPad"
+subtitle: "Final projects built by students<br>on MSP430 LaunchPad boards"
 permalink: /teaching/cpe325-projects/
 ---
 
